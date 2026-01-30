@@ -1,16 +1,16 @@
-Project Description
+#Project Description
 
 SDN-Driven Load Balancing for Cloud is a software-defined networking (SDN) based project that implements intelligent load balancing in cloud environments. The project leverages centralized network control to dynamically distribute traffic across multiple servers, improving resource utilization, scalability, and network performance.
 
-Problem Statement
+#Problem Statement
 
 Traditional load balancing mechanisms in cloud networks are often static, hardware-dependent, and lack real-time adaptability. These limitations lead to uneven traffic distribution, congestion, and inefficient use of cloud resources.
 
-Solution Approach
+#Solution Approach
 
 This project uses Software-Defined Networking (SDN) to separate the control plane from the data plane, enabling programmable and dynamic traffic management. The SDN controller continuously monitors network conditions and applies load balancing logic to route traffic through optimal paths.
 
-Key Features
+#Key Features
 
 Centralized SDN-based traffic control
 
@@ -22,7 +22,7 @@ Improved bandwidth utilization and reduced congestion
 
 Scalable design suitable for cloud environments
 
-Technologies Used
+#Technologies Used
 
 Programming Language: Python
 
@@ -44,7 +44,7 @@ sdn_logic.py – Implements SDN load balancing logic
 
 tests/ – Contains test cases for validation
 
-Use Cases
+#Use Cases
 
 Cloud data center traffic optimization
 
@@ -54,6 +54,6 @@ Learning and experimenting with SDN controllers
 
 Simulation of intelligent load balancing strategies
 
-Outcome
+#Outcome
 
 The project demonstrates how SDN can be effectively used to implement flexible and adaptive load balancing in cloud networks, resulting in better performance and efficient resource management compared to traditional approaches.
